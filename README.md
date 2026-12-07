@@ -13,7 +13,7 @@ width="48%"/>
 
 <div align="center">
   
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=4ECDC4&center=true&vCenter=true&width=600&lines=Ratnesh+Kumar+Singh;Data+Scientist+%7C+AI%2FML+Engineer;4%2B+Years+Building+Production+AI+Systems" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=4ECDC4&center=true&vCenter=true&width=600&lines=Ratnesh+Kumar+Singh;Data+Scientist+%7C+AI%2FML+Engineer;5%2B+Years+Building+Production+AI+Systems" alt="Typing SVG" />
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=2000&pause=1000&color=F38181&center=true&vCenter=true&width=600&lines=Built+with+passion+for+the+AI+Community+🚀;Innovating+the+Future+of+AI+%26+ML;MLOps+%7C+LLMOps+%7C+AIOps+%7C+GenAI+%7C+AgenticAI+Excellence" alt="Footer Typing SVG" />
 
@@ -25,7 +25,7 @@ width="48%"/>
   
   **Data Scientist | AI/ML Engineer | CV | NLP | GeN AI | Agentic AI Specialist**
   
-  📍[Delhi , DL , INDIA](https://yometro.com) |📍[SanFrancisco , CA , USA ](https://www.google.com/maps?sca_esv=6b1d8f50b92f85a4&sxsrf=AE3TifPQ7XE3vDet2pOVwjeibceYUiK9nQ:1764930305214&kgmid=/g/11j_00qqb_&shndl=30&shem=damc,lcuae,uaasie,shrtsdl&kgs=35af57b442bb2fb6&um=1&ie=UTF-8&fb=1&gl=in&sa=X&geocode=Ke-TVu4-gYWAMaN7si2tSauB&daddr=548+Market+St+PMB+78990,+San+Francisco,+CA+94104,+United+States) | 💼 4+ Years Experience | 🚀 Building Production-Grade AI/ML Systems
+  📍[Delhi , DL , INDIA](https://yometro.com) |📍[SanFrancisco , CA , USA ](https://www.google.com/maps?sca_esv=6b1d8f50b92f85a4&sxsrf=AE3TifPQ7XE3vDet2pOVwjeibceYUiK9nQ:1764930305214&kgmid=/g/11j_00qqb_&shndl=30&shem=damc,lcuae,uaasie,shrtsdl&kgs=35af57b442bb2fb6&um=1&ie=UTF-8&fb=1&gl=in&sa=X&geocode=Ke-TVu4-gYWAMaN7si2tSauB&daddr=548+Market+St+PMB+78990,+San+Francisco,+CA+94104,+United+States) | 💼 5+ Years Experience | 🚀 Building Production-Grade AI/ML Systems
   
 </div>
 
@@ -579,7 +579,7 @@ width="48%"/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=24,20,12,6&height=3" width="100%">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=4ECDC4&center=true&vCenter=true&width=600&lines=Ratnesh+Kumar+Singh;Data+Scientist+%7C+AI%2FML+Engineer;4%2B+Years+Building+Production+AI+Systems" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=4ECDC4&center=true&vCenter=true&width=600&lines=Ratnesh+Kumar+Singh;Data+Scientist+%7C+AI%2FML+Engineer;5%2B+Years+Building+Production+AI+Systems" alt="Typing SVG" />
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=2000&pause=1000&color=F38181&center=true&vCenter=true&width=600&lines=Built+with+passion+for+the+AI+Community+🚀;Innovating+the+Future+of+AI+%26+ML;MLOps+%7C+LLMOps+%7C+AIOps+%7C+GenAI+%7C+AgenticAI+Excellence" alt="Footer Typing SVG" />
 
